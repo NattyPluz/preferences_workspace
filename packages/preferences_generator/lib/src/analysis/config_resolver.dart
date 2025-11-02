@@ -102,6 +102,7 @@ class ConfigResolver {
       );
     }
 
+
     return (
       getter: UnresolvedMethodConfig.fromReader(annotationReader.read(Names.field.getter)),
       setter: UnresolvedMethodConfig.fromReader(annotationReader.read(Names.field.setter)),
